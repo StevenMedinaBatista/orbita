@@ -4,7 +4,10 @@
 
 **Un tema pastel para Windows Terminal con perfiles de CMD y Windows PowerShell.**
 
-[Descargar ZIP](https://github.com/StevenMedinaBatista/orbita/archive/refs/heads/main.zip) · [Instalación](#instalación) · [Personalización](#personalización) · [Desinstalación](#desinstalación)
+<!-- Adjuntar el instalador como Orbita-Windows.zip en cada release estable. -->
+<a href="https://github.com/StevenMedinaBatista/orbita/releases/latest/download/Orbita-Windows.zip"><img src="docs/descargar.svg" alt="Descargar instalador de Órbita para Windows (ZIP)" width="340"></a>
+
+[Última versión estable](https://github.com/StevenMedinaBatista/orbita/releases/latest) · [Instalación](#instalación) · [Personalización](#personalización) · [Desinstalación](#desinstalación)
 
 </div>
 
@@ -16,7 +19,7 @@
 
 Necesitas **Windows Terminal estable** abierto al menos una vez, Windows PowerShell 5.1 y conexión a Internet para la primera instalación. Para ver el estado del repositorio, instala [Git para Windows](https://gitforwindows.org/) antes de ejecutar el instalador.
 
-1. [Descarga el proyecto](https://github.com/StevenMedinaBatista/orbita/archive/refs/heads/main.zip) y extrae el ZIP completamente.
+1. [Descarga el instalador de la última versión estable](https://github.com/StevenMedinaBatista/orbita/releases/latest/download/Orbita-Windows.zip) y extrae todo el contenido del ZIP.
 2. Revisa los scripts y haz doble clic en **`install.cmd`**. No requiere permisos de administrador.
 3. En Windows Terminal, abre el menú junto a **+** y selecciona **Órbita CMD** u **Órbita PowerShell**.
 

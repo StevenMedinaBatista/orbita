@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="58" viewBox="0 0 340 58" role="img" aria-labelledby="title">
+  <title id="title">Descargar instalador de Órbita para Windows en ZIP</title>
+  <defs>
+    <linearGradient id="pastel">
+      <stop stop-color="#c7aeff"/>
+      <stop offset="1" stop-color="#ffbfd9"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="338" height="56" rx="14" fill="url(#pastel)" stroke="#a399da"/>
+  <g fill="none" stroke="#19192c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 17v16m-7-7 7 7 7-7M20 34v5h22v-5"/>
+  </g>
+  <text x="154" y="35" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#19192c">Descargar instalador</text>
+  <rect x="258" y="13" width="68" height="32" rx="9" fill="#19192c"/>
+  <path fill="#8be9d3" d="M269 22h6v6h-6zm8 0h6v6h-6zm-8 8h6v6h-6zm8 0h6v6h-6z"/>
+  <text x="292" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ece8ff">ZIP</text>
+</svg>
