@@ -1,0 +1,23 @@
+{
+  "name": "Órbita",
+  "blue": "#93BDFF",
+  "brightYellow": "#FFDAAB",
+  "red": "#FF96AC",
+  "brightPurple": "#C7AEFF",
+  "brightRed": "#FFB5D2",
+  "brightBlack": "#AAA9CA",
+  "purple": "#C6A0F6",
+  "selectionBackground": "#52466E",
+  "brightGreen": "#B1F3C5",
+  "brightWhite": "#FAF8FF",
+  "green": "#9CE5B8",
+  "yellow": "#FFCE9C",
+  "white": "#D5D2EE",
+  "foreground": "#ECE8FF",
+  "cursorColor": "#C7AEFF",
+  "brightBlue": "#A399DA",
+  "cyan": "#8BDDE4",
+  "black": "#25243A",
+  "brightCyan": "#8BE9D3",
+  "background": "#19192C"
+}

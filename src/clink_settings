@@ -1,0 +1,10 @@
+clink.default_bindings = windows
+history.save = False
+clink.autoupdate = off
+cmd.ctrld_exits = False
+color.cmd = sgr 93
+color.executable = sgr 93
+color.argmatcher = sgr 93
+color.flag = sgr 96
+color.arg = sgr 97
+color.input = sgr 38;2;236;232;255

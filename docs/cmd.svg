@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Órbita CMD">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#c3b4fb"/><stop offset=".55" stop-color="#8283bc"/><stop offset="1" stop-color="#efadc2"/></linearGradient></defs>
+<rect width="1200" height="500" rx="22" fill="url(#bg)"/>
+<g fill="none" stroke="#fff" opacity=".32" transform="rotate(-17 600 250)"><ellipse cx="600" cy="250" rx="690" ry="241"/><ellipse cx="600" cy="250" rx="713" ry="260"/></g>
+<rect x="49" y="58" width="1102" height="398" rx="16" fill="#282346" opacity=".24"/>
+<rect x="48" y="43" width="1104" height="400" rx="14" fill="#101021"/>
+<path fill="#19192c" d="M48 90h14V63q0-10 10-10h246q10 0 10 10v27h824v339q0 14-14 14H62q-14 0-14-14Z"/>
+<g font-family="Consolas,monospace" font-size="16" fill="#ece8ff">
+<text x="80" y="78" fill="#8be9d3">&gt;_</text><text x="114" y="78">Órbita CMD</text><text x="296" y="78">×</text><text x="348" y="78">＋  ⌄</text>
+<path d="M1018 70h13m34-6h11v11h-11zM1110 64l12 12m0-12-12 12" stroke="#ece8ff" fill="none"/>
+<path fill="#ffdaab" d="M142 128l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+<path fill="#ffb5d2" d="M210 135h9v9h-9ZM219 135h9v9h-9ZM228 135h9v9h-9ZM237 135h9v9h-9ZM246 135h9v9h-9Z"/>
+<text xml:space="preserve" x="309" y="141" font-size="18" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#8be9d3">·   </text>
+<path fill="#c7aeff" d="M363 126h9v9h-9ZM399 126h9v18h-9ZM435 126h9v18h-9ZM516 126h9v9h-9ZM525 126h9v18h-9Z"/>
+<path fill="#ffb5d2" d="M696 135h9v9h-9ZM705 126h9v9h-9ZM714 126h9v9h-9ZM723 126h9v9h-9ZM732 126h9v9h-9ZM759 135h9v9h-9ZM1038 126h9v18h-9Z"/>
+<path fill="#ffb5d2" d="M183 153h9v9h-9ZM192 144h9v18h-9ZM201 144h9v18h-9ZM210 144h9v18h-9ZM219 144h9v18h-9ZM228 144h9v18h-9ZM237 144h9v18h-9ZM246 144h9v18h-9ZM255 144h9v18h-9ZM264 153h9v9h-9Z"/>
+<path fill="#ffdaab" d="M291 153h9v9h-9ZM300 153h9v9h-9ZM309 144h9v9h-9Z"/>
+<path fill="#c7aeff" d="M363 144h9v18h-9ZM399 144h9v18h-9ZM408 153h9v9h-9ZM417 153h9v9h-9ZM426 153h9v9h-9ZM435 144h9v18h-9ZM453 153h9v9h-9ZM462 144h9v9h-9ZM471 144h9v9h-9ZM480 144h9v9h-9ZM489 153h9v9h-9ZM525 144h9v18h-9ZM570 144h9v9h-9ZM579 144h9v9h-9ZM588 144h9v9h-9ZM597 153h9v9h-9Z"/>
+<path fill="#ffb5d2" d="M696 144h9v9h-9ZM705 153h9v9h-9ZM714 153h9v9h-9ZM723 153h9v9h-9ZM750 144h9v9h-9ZM759 144h9v18h-9ZM768 144h9v9h-9ZM777 144h9v9h-9ZM804 153h9v9h-9ZM813 144h9v9h-9ZM822 144h9v9h-9ZM831 144h9v9h-9ZM840 153h9v9h-9ZM858 144h9v18h-9ZM894 144h9v18h-9ZM912 153h9v9h-9ZM921 144h9v9h-9ZM930 144h9v9h-9ZM939 144h9v9h-9ZM948 153h9v9h-9ZM966 144h9v18h-9ZM975 144h9v9h-9ZM984 144h9v9h-9ZM993 144h9v9h-9ZM1002 153h9v9h-9ZM1038 144h9v18h-9Z"/>
+<text xml:space="preserve" x="129" y="177" font-size="18" textLength="45" lengthAdjust="spacingAndGlyphs" fill="#8be9d3">·    </text>
+<path fill="#c7aeff" d="M174 162h9v18h-9ZM183 162h9v18h-9ZM192 162h9v18h-9ZM201 162h9v18h-9ZM210 162h9v18h-9ZM219 162h9v18h-9ZM228 162h9v18h-9ZM237 162h9v18h-9ZM246 162h9v18h-9Z"/>
+<path fill="#ffdaab" d="M255 171h9v9h-9ZM264 162h9v9h-9ZM273 162h9v9h-9ZM282 162h9v9h-9ZM309 162h9v9h-9Z"/>
+<path fill="#c7aeff" d="M363 162h9v18h-9ZM399 162h9v18h-9ZM435 162h9v18h-9ZM453 162h9v18h-9ZM489 162h9v18h-9ZM525 162h9v18h-9ZM561 171h9v9h-9ZM570 162h9v9h-9ZM579 162h9v9h-9ZM588 162h9v9h-9ZM597 162h9v18h-9ZM633 171h9v9h-9ZM642 171h9v9h-9Z"/>
+<path fill="#ffb5d2" d="M732 162h9v18h-9ZM759 162h9v18h-9ZM786 171h9v9h-9ZM804 162h9v18h-9ZM813 162h9v9h-9ZM822 162h9v9h-9ZM831 162h9v9h-9ZM840 162h9v9h-9ZM858 162h9v9h-9ZM867 171h9v9h-9ZM885 171h9v9h-9ZM894 162h9v9h-9ZM912 162h9v18h-9ZM921 162h9v9h-9ZM930 162h9v9h-9ZM939 162h9v9h-9ZM948 162h9v9h-9ZM966 162h9v18h-9ZM1002 162h9v18h-9ZM1038 162h9v9h-9Z"/>
+<path fill="#c7aeff" d="M174 180h9v18h-9ZM183 180h9v18h-9ZM192 180h9v18h-9ZM201 180h9v18h-9ZM210 180h9v18h-9Z"/>
+<path fill="#ffdaab" d="M219 189h9v9h-9ZM228 189h9v9h-9ZM237 180h9v9h-9ZM246 180h9v9h-9Z"/>
+<path fill="#c7aeff" d="M255 180h9v18h-9ZM264 180h9v18h-9ZM273 180h9v18h-9Z"/>
+<path fill="#ffdaab" d="M282 189h9v9h-9ZM291 180h9v9h-9Z"/>
+<path fill="#c7aeff" d="M363 180h9v9h-9ZM399 180h9v9h-9ZM435 180h9v9h-9ZM462 180h9v9h-9ZM471 180h9v9h-9ZM480 180h9v9h-9ZM516 180h9v9h-9ZM525 180h9v9h-9ZM534 180h9v9h-9ZM570 180h9v9h-9ZM579 180h9v9h-9ZM588 180h9v9h-9ZM597 180h9v9h-9ZM624 189h9v9h-9ZM633 180h9v9h-9Z"/>
+<path fill="#ffb5d2" d="M696 180h9v9h-9ZM705 180h9v9h-9ZM714 180h9v9h-9ZM723 180h9v9h-9ZM768 180h9v9h-9ZM777 180h9v9h-9ZM813 180h9v9h-9ZM822 180h9v9h-9ZM831 180h9v9h-9ZM876 180h9v9h-9ZM921 180h9v9h-9ZM930 180h9v9h-9ZM939 180h9v9h-9ZM966 180h9v9h-9ZM1002 180h9v9h-9ZM1038 180h9v9h-9Z"/>
+<path fill="#ffdaab" d="M147 207h9v9h-9ZM156 207h9v9h-9ZM165 198h9v9h-9ZM174 198h9v9h-9ZM183 198h9v9h-9ZM192 198h9v9h-9Z"/>
+<path fill="#a399da" d="M201 198h9v18h-9ZM210 198h9v18h-9ZM219 198h9v18h-9ZM228 198h9v18h-9ZM237 198h9v18h-9ZM246 198h9v18h-9ZM255 198h9v18h-9ZM264 198h9v18h-9ZM273 198h9v9h-9Z"/>
+<path fill="#ffdaab" d="M129 216h9v9h-9ZM138 216h9v9h-9ZM147 216h9v9h-9Z"/>
+<path fill="#a399da" d="M183 216h9v9h-9ZM192 216h9v18h-9ZM201 216h9v18h-9ZM210 216h9v18h-9ZM219 216h9v18h-9ZM228 216h9v18h-9ZM237 216h9v18h-9ZM246 216h9v18h-9ZM255 216h9v9h-9Z"/>
+<path fill="#ffb5d2" d="M304 218l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+<text xml:space="preserve" x="345" y="231" font-size="18" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#8be9d3">Buenas noches  </text>
+<text xml:space="preserve" x="480" y="231" font-size="18" textLength="315" lengthAdjust="spacingAndGlyphs" fill="#aaa9ca">·  domingo, 27 de diciembre de 2026</text>
+<text xml:space="preserve" x="165" y="249" font-size="18" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#8be9d3">·   </text>
+<path fill="#a399da" d="M201 234h9v9h-9ZM210 234h9v9h-9ZM219 234h9v9h-9ZM228 234h9v9h-9ZM237 234h9v9h-9Z"/>
+<path fill="#ffb5d2" d="M345 242h9v4h-9ZM354 242h9v4h-9Z"/>
+<path fill="#ffdaab" d="M372 242h9v4h-9ZM381 242h9v4h-9Z"/>
+<path fill="#8be9d3" d="M399 242h9v4h-9ZM408 242h9v4h-9Z"/>
+<path fill="#a399da" d="M426 242h9v4h-9ZM435 242h9v4h-9Z"/>
+<path fill="#c7aeff" d="M453 242h9v4h-9ZM462 242h9v4h-9Z"/>
+<text xml:space="preserve" x="489" y="249" font-size="18" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#aaa9ca">CMD</text>
+<text xml:space="preserve" x="94" y="330" font-size="20" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#aaa9ca">╭─ </text>
+<text xml:space="preserve" x="130" y="330" font-size="20" textLength="156" lengthAdjust="spacingAndGlyphs" fill="#c7aeff">C:\Dev\orbita</text>
+<text xml:space="preserve" x="286" y="330" font-size="20" textLength="96" lengthAdjust="spacingAndGlyphs" fill="#ffb5d2">  ⑂ main</text>
+<text xml:space="preserve" x="382" y="330" font-size="20" textLength="192" lengthAdjust="spacingAndGlyphs" fill="#ffdaab">  ● 2 pendientes</text>
+<text xml:space="preserve" x="574" y="330" font-size="20" textLength="276" lengthAdjust="spacingAndGlyphs" fill="#8be9d3">  ● 1 listo para commit</text>
+<text xml:space="preserve" x="94" y="358" font-size="20" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#aaa9ca">╰─ </text>
+<text xml:space="preserve" x="130" y="358" font-size="20" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#8be9d3">❯ </text>
+<text xml:space="preserve" x="154" y="358" font-size="20" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#ffdaab">git</text>
+<text xml:space="preserve" x="190" y="358" font-size="20" textLength="84" lengthAdjust="spacingAndGlyphs" fill="#ece8ff"> status</text>
+<rect x="277" y="340" width="10" height="22" fill="#c7aeff"/></g></svg>
