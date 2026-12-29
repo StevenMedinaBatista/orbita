@@ -2,12 +2,12 @@
 
 # 🪐 Órbita
 
-**Un tema pastel para Windows Terminal con perfiles de CMD y Windows PowerShell.**
+**CMD y Windows PowerShell con colores pastel en Windows Terminal y Visual Studio Code.**
 
 <!-- Adjuntar el instalador como Orbita-Windows.zip en cada release estable. -->
 <a href="https://github.com/StevenMedinaBatista/orbita/releases/latest/download/Orbita-Windows.zip"><img src="docs/descargar.svg" alt="Descargar instalador de Órbita para Windows (ZIP)" width="340"></a>
 
-[Última versión estable](https://github.com/StevenMedinaBatista/orbita/releases/latest) · [Instalación](#instalación) · [Personalización](#personalización) · [Desinstalación](#desinstalación)
+[Última versión estable](https://github.com/StevenMedinaBatista/orbita/releases/latest) · [Windows Terminal](#windows-terminal) · [VS Code](#visual-studio-code) · [Personalización](#personalización) · [Desinstalación](#desinstalación)
 
 </div>
 
@@ -17,9 +17,32 @@
 
 ## Instalación
 
-Necesitas **Windows Terminal estable** abierto al menos una vez, Windows PowerShell 5.1 y conexión a Internet para la primera instalación. Para ver el estado del repositorio, instala [Git para Windows](https://gitforwindows.org/) antes de ejecutar el instalador.
+Necesitas Windows PowerShell 5.1 y conexión a Internet para la primera descarga de Clink. Para ver el estado del repositorio, instala [Git para Windows](https://gitforwindows.org/) antes de ejecutar el instalador.
 
-1. [Descarga el instalador de la última versión estable](https://github.com/StevenMedinaBatista/orbita/releases/latest/download/Orbita-Windows.zip) y extrae todo el contenido del ZIP.
+[Descarga el instalador de la última versión estable](https://github.com/StevenMedinaBatista/orbita/releases/latest/download/Orbita-Windows.zip) y extrae todo el ZIP. Revisa los scripts y elige dónde instalar. Puedes ejecutar ambos por separado, sin permisos de administrador.
+
+| Destino | Haz doble clic en | Resultado |
+| --- | --- | --- |
+| Windows Terminal | `install.cmd` | Añade los dos perfiles a Windows Terminal. |
+| Visual Studio Code | `install-vscode.cmd` | Añade los dos perfiles al selector de VS Code. |
+
+### Visual Studio Code
+
+Abre **VS Code estable** en Windows al menos una vez. Ejecuta `install-vscode.cmd` y abre el panel **Terminal**. Pulsa la flecha junto a **+** y selecciona **Órbita CMD** u **Órbita PowerShell**. Tus terminales abiertas y los perfiles habituales siguen disponibles.
+
+Para que **+** abra Órbita CMD de forma predeterminada, ejecuta este comando desde la carpeta extraída.
+
+```powershell
+.\install-vscode.cmd -Default CMD
+```
+
+Puedes cambiarlo en cualquier momento con **Terminal: Select Default Profile** en la paleta de comandos. Si el espacio de trabajo define su propio perfil predeterminado, esa selección tiene prioridad.
+
+El saludo y el prompt usan colores RGB propios. El fondo y la fuente siguen los ajustes de VS Code. El instalador solo modifica los perfiles de terminal y, si lo solicitas, el perfil predeterminado en `%APPDATA%\Code\User\settings.json`. No cambia el tema del editor ni la configuración de Windows Terminal. La integración está pensada para el perfil de usuario predeterminado y terminales locales de Windows.
+
+### Windows Terminal
+
+1. Abre Windows Terminal estable al menos una vez.
 2. Revisa los scripts y haz doble clic en **`install.cmd`**. No requiere permisos de administrador.
 3. En Windows Terminal, abre el menú junto a **+** y selecciona **Órbita CMD** u **Órbita PowerShell**.
 
@@ -72,18 +95,22 @@ El instalador guarda una copia de `settings.json` junto al original antes de ree
 
 ## Desinstalación
 
-Desde la carpeta del proyecto, ejecuta lo siguiente y abre una pestaña nueva.
+Desde la carpeta extraída, usa el comando del destino que quieras retirar.
 
 ```powershell
+# Solo VS Code
+.\install-vscode.cmd -Uninstall
+
+# Solo Windows Terminal
 .\install.cmd -Uninstall
 ```
 
-Se retiran los dos perfiles y la paleta. Si Órbita era el perfil predeterminado, se recupera la selección anterior. Para eliminar también la caché y las versiones descargadas, cierra las pestañas de Órbita y borra la carpeta `%LOCALAPPDATA%\OrbitaTerminal`. Las copias de seguridad quedan junto a `settings.json`.
+Se retiran los perfiles del destino elegido. Si Órbita era el perfil predeterminado, se recupera la selección anterior. Las copias de seguridad quedan junto a cada `settings.json`. Solo después de desinstalar ambos destinos y cerrar sus pestañas puedes borrar la caché y los archivos compartidos en `%LOCALAPPDATA%\OrbitaTerminal`.
 
 ## Solución de problemas
 
 - **Windows bloquea un script descargado.** Revisa el código y usa la opción de clonar con Git. Si el equipo está administrado, consulta la política de tu organización.
-- **Error al leer la configuración.** El instalador requiere JSON válido con `profiles.list`. Los comentarios y las comas finales pueden impedir la lectura en Windows PowerShell 5.1.
+- **Error al leer la configuración de Windows Terminal.** Se requiere JSON válido con `profiles.list`. VS Code admite comentarios y comas finales en sus propios ajustes.
 - **Falta el indicador de Git.** Comprueba `git --version` desde una pestaña nueva y repite la instalación si instalaste Git después de Órbita.
 - **No aparece el perfil.** Comprueba que usas Windows Terminal estable y que tu menú de pestañas incluye los perfiles restantes.
 

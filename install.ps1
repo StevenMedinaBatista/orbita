@@ -3,6 +3,7 @@
 param(
     [ValidatePattern('^[\p{L}\p{M}0-9 ._-]{1,30}$')][string]$Name,
     [ValidateSet('Keep','CMD','PowerShell')][string]$Default='Keep',
+    [switch]$VSCodeOnly,
     [switch]$Uninstall
 )
 $ErrorActionPreference='Stop'
@@ -12,27 +13,9 @@ function Get-ZipHash($Path) {
     finally { $sha.Dispose() }
 }
 $root = Join-Path $env:LOCALAPPDATA 'OrbitaTerminal'
-$settings = Join-Path $env:LOCALAPPDATA 'Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json'
-if (!(Test-Path -LiteralPath $settings)) {
-    $settings=Join-Path $env:LOCALAPPDATA 'Microsoft\Windows Terminal\settings.json'
-}
-if (!(Test-Path -LiteralPath $settings)) { throw 'Abre Windows Terminal estable una vez antes de instalar.' }
-$raw=[IO.File]::ReadAllText($settings)
-$wt=ConvertFrom-Json -InputObject $raw
-if ($null -eq $wt.profiles.list) { throw 'Se requiere profiles.list en settings.json.' }
-$cmdId='{c36ed719-bbab-4994-9f12-67129d7a15bd}'
-$psId='{f09d7e67-25a8-4f58-a021-89bf34578050}'
-$scheme='Órbita Pastel'
-$profiles=@($wt.profiles.list | Where-Object { $_ -and $_.guid -notin $cmdId,$psId })
-$schemes=@($wt.schemes | Where-Object { $_ -and $_.name -ne $scheme })
 $state="$root\previous.json"
 $utf8=[Text.UTF8Encoding]::new($false)
-if ($Uninstall) {
-    if (!(Test-Path -LiteralPath $state)) { throw 'No se encontró una instalación de Órbita.' }
-    if ($wt.defaultProfile -in $cmdId,$psId) {
-        $wt.defaultProfile=([IO.File]::ReadAllText($state) | ConvertFrom-Json).original
-    }
-} else {
+if (!$Uninstall) {
     if (!$Name) { $Name=($env:USERNAME -split '[ ._]')[0] -replace '[^\p{L}\p{M}0-9-]','' }
     if (!$Name.Trim()) { $Name='Amigo' }
     $version='1.9.38'
@@ -58,6 +41,46 @@ if ($Uninstall) {
     $lua=[IO.File]::ReadAllText("$PSScriptRoot\src\orbita.lua")
     $lua=$lua.Replace('__GIT_EXE__',$gitPath.Replace('\','\\')).Replace('__GIT_AVAILABLE__',([bool]$gitPath).ToString().ToLowerInvariant())
     [IO.File]::WriteAllText("$target\profile\orbita.lua",$lua,$utf8)
+    if ($VSCodeOnly) {
+        $cmd=[IO.File]::ReadAllText("$PSScriptRoot\src\start.cmd").Replace('clink_ARCH.exe',"clink_$arch.exe")
+        [IO.File]::WriteAllText("$target\start.cmd",$cmd,[Text.Encoding]::ASCII)
+        # Emit RGB only inside these profiles. Keep the editor and other terminals unchanged.
+        $rgb=@{90='170;169;202';91='255;181;210';92='177;243;197';93='255;218;171';94='163;153;218';95='199;174;255';96='139;233;211';31='255;150;172'}
+        foreach ($path in 'welcome.ps1','prompt.ps1','profile\orbita.lua','profile\clink_settings') {
+            $source=[IO.File]::ReadAllText("$target\$path")
+            foreach ($key in $rgb.Keys) {
+                $color='38;2;'+$rgb[$key]
+                $source=$source.Replace("[$($key)m","[$($color)m").Replace('color="'+$key+'"','color="'+$color+'"').Replace("sgr $key","sgr $color")
+            }
+            $encoding=if ($path.EndsWith('.ps1')) { [Text.UTF8Encoding]::new($true) } else { $utf8 }
+            [IO.File]::WriteAllText("$target\$path",$source,$encoding)
+        }
+    }
+}
+if ($VSCodeOnly) {
+    . "$PSScriptRoot\src\vscode.ps1"
+    Set-OrbitaCode
+    return
+}
+$settings = Join-Path $env:LOCALAPPDATA 'Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json'
+if (!(Test-Path -LiteralPath $settings)) {
+    $settings=Join-Path $env:LOCALAPPDATA 'Microsoft\Windows Terminal\settings.json'
+}
+if (!(Test-Path -LiteralPath $settings)) { throw 'Abre Windows Terminal estable una vez antes de instalar.' }
+$raw=[IO.File]::ReadAllText($settings)
+$wt=ConvertFrom-Json -InputObject $raw
+if ($null -eq $wt.profiles.list) { throw 'Se requiere profiles.list en settings.json.' }
+$cmdId='{c36ed719-bbab-4994-9f12-67129d7a15bd}'
+$psId='{f09d7e67-25a8-4f58-a021-89bf34578050}'
+$scheme='Órbita Pastel'
+$profiles=@($wt.profiles.list | Where-Object { $_ -and $_.guid -notin $cmdId,$psId })
+$schemes=@($wt.schemes | Where-Object { $_ -and $_.name -ne $scheme })
+if ($Uninstall) {
+    if (!(Test-Path -LiteralPath $state)) { throw 'No se encontró una instalación de Órbita.' }
+    if ($wt.defaultProfile -in $cmdId,$psId) {
+        $wt.defaultProfile=([IO.File]::ReadAllText($state) | ConvertFrom-Json).original
+    }
+} else {
     $palette=[IO.File]::ReadAllText("$PSScriptRoot\src\palette.json") | ConvertFrom-Json
     $palette.name=$scheme
     $schemes+=$palette
