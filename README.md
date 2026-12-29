@@ -30,6 +30,8 @@ Necesitas Windows PowerShell 5.1 y conexión a Internet para la primera descarga
 
 ![Órbita CMD en el panel Terminal de VS Code con el tema Bearded Theme Arc Blueberry, la rama main y los contadores de Git](docs/vscode.svg)
 
+¿Quieres la misma paleta pastel en el editor? [Instala Órbita Theme desde Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=StevenMedinaBatista.orbita-theme) y selecciona **Órbita — Pastel Night**. Es opcional y puedes seguir usando tu tema actual con ambos perfiles.
+
 Abre **VS Code estable** en Windows al menos una vez. Ejecuta `install-vscode.cmd` y abre el panel **Terminal**. Pulsa la flecha junto a **+** y selecciona **Órbita CMD** u **Órbita PowerShell**. Tus terminales abiertas y los perfiles habituales siguen disponibles.
 
 Para que **+** abra Órbita CMD de forma predeterminada, ejecuta este comando desde la carpeta extraída.
